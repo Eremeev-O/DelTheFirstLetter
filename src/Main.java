@@ -1,9 +1,10 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.List;
+import static service.DelTheFirstLetter.delTheFirstLetter;
+
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.println("Hello and welcome!");
+        List<String> names = List.of("Женя", "Катя", "Федя", "" ,"Оля");
+        List<String> out = delTheFirstLetter(names);
+        System.out.println(out);
         }
     }
